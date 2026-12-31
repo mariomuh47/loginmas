@@ -2,15 +2,15 @@
  "sources": {
   "genshin": {
    "ok": true,
-   "updated": "2026-12-31T00:11:59.417Z"
+   "updated": "2026-12-31T01:40:53.949Z"
   },
   "ba": {
    "ok": true,
-   "updated": "2026-12-31T00:11:59.417Z"
+   "updated": "2026-12-31T01:40:53.949Z"
   },
   "endfield": {
    "ok": true,
-   "updated": "2026-12-31T00:11:59.417Z"
+   "updated": "2026-12-31T01:40:53.949Z"
   }
  },
  "events": [
@@ -970,7 +970,7 @@
    "end": "2027-02-23T01:59:00.000Z",
    "url": "https://ba.joexyz.online/global/roadmap",
    "type": "Event",
-   "name": "Start Your Engines!～183号よ永遠に！～"
+   "name": "Start Your Engines!　～183号よ永遠に！～ "
   },
   {
    "game": "ba",
@@ -1150,7 +1150,7 @@
    "end": "2027-04-20T01:59:00.000Z",
    "url": "https://ba.joexyz.online/global/roadmap",
    "type": "Event",
-   "name": "ENGAGE!～トリニティ・フォレストに潜む謎～"
+   "name": "ENGAGE!　～トリニティ・フォレストに潜む謎～"
   },
   {
    "game": "ba",
