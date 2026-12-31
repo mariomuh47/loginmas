@@ -2,15 +2,15 @@
  "sources": {
   "genshin": {
    "ok": true,
-   "updated": "2026-12-31T01:41:27.423Z"
+   "updated": "2026-12-31T15:23:31.406Z"
   },
   "ba": {
    "ok": true,
-   "updated": "2026-12-31T01:41:27.423Z"
+   "updated": "2026-12-31T15:23:31.406Z"
   },
   "endfield": {
    "ok": true,
-   "updated": "2026-12-31T01:41:27.423Z"
+   "updated": "2026-12-31T15:23:31.406Z"
   }
  },
  "events": [
@@ -644,7 +644,7 @@
    "url": "https://endfieldtools.dev/events/",
    "time": "date",
    "start": "2026-12-29",
-   "end": null
+   "end": "2027-02-01"
   },
   {
    "game": "endfield",
